@@ -21,7 +21,7 @@ SELECT
   CASE
     WHEN frequency >= 3 AND r_score >= 4 THEN 'Champions'
     WHEN frequency >= 2 AND r_score >= 3 THEN 'Loyal'
-    WHEN frequency >= 2                  THEN 'At Risk'
+    WHEN frequency >= 2                  THEN 'Lapsed Repeat'
     WHEN r_score >= 4                    THEN 'New Customers'
     ELSE 'One-Time Lapsed'
   END AS segment
